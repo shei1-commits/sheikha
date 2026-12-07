@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="تصوّر لنظام يرصد المركبات المتوقفة بشكل غير اعتيادي ويُحذّر السائقين القادمين بإضاءة أرضية حمراء وصفراء. A proposed system that detects vehicles stopped unexpectedly and warns approaching drivers with red and yellow ground-level LEDs.">
+  <meta name="theme-color" content="#F2F0E9">
+  <title data-en="A’arif | Smart Traffic Warning System | Sheikha Alomair">أعيرف | نظام الإنذار المروري الذكي | شيخة العمير</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" integrity="sha384-h6zo6Nbz0CultxaDNfNd46L8WMyvkfqZMQ5AuajkUEkfadkUQm7ta43zXlOWqz9S">
+  <script type="module" src="../site.js" integrity="sha384-VLBMwtK2CBtmrKpvVyS/eb3NZ7MRx1shyeMfsFqqWzFhymx9/YICDB4kQUwhvx2S"></script>
+  <script defer src="../vendor/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
+  <script defer src="../vendor/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+  <script defer src="../motion.js" integrity="sha384-rN9BzVNMBEuDaIAYSxKZP9MJ7UO/pv3xhD3f2lyPcEkGzl2UCoKTxu+qEzUprCok"></script>
+  <script type="module" src="../simulation.js" integrity="sha384-EpSgaA+afU07IGwJ3hsslJtBGAprNTO9XFuW2yRBNslPm3/TGxTmtkuuaB+bzFsr"></script>
+</head>
+<body id="home" class="inner-page">
+  <a class="skip-link" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="../index.html#home" aria-label="شيخة العمير، الرئيسية" data-en-label="Sheikha Alomair, home">
+        <span aria-hidden="true" dir="ltr">S<span>.</span>A</span>
+      </a>
+      <nav class="desktop-nav" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+        <a href="../index.html#work" data-en="Projects">المشاريع</a>
+        <a href="../index.html#journey" data-en="Impact">الأثر</a>
+        <a href="../index.html#about" data-en="About">عنّي</a>
+        <a href="../index.html#media" data-en="News">الأخبار</a>
+        <a href="../index.html#contact" class="nav-contact" data-en="Contact">التواصل</a>
+      </nav>
+      <div class="header-controls">
+        <button id="language" class="language-button" type="button" lang="en" aria-label="Switch to English" hidden>EN</button>
+        <button id="open-menu" class="menu-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false" hidden>
+          <span data-en="Menu">القائمة</span>
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-labelledby="menu-title">
+    <div class="menu-header wrap">
+      <p id="menu-title" data-en="Menu">القائمة</p>
+      <button id="close-menu" class="close-menu" type="button" aria-label="إغلاق القائمة" data-en-label="Close menu" autofocus>×</button>
+    </div>
+    <nav class="menu-links wrap" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+      <a href="../index.html#work" data-en="Projects">المشاريع</a>
+      <a href="../index.html#journey" data-en="Impact">الأثر</a>
+      <a href="../index.html#about" data-en="About">عنّي</a>
+      <a href="../index.html#media" data-en="News">الأخبار</a>
+      <a href="../index.html#contact" data-en="Contact">التواصل</a>
+    </nav>
+  </dialog>
+
+  <main id="main" tabindex="-1">
+<div class="wrap">
+    <div class="case-hero case-hero--road">
+      <a href="../index.html#work" class="text-link" data-en="Selected projects">المشاريع المختارة</a>
+      <div class="case-overview">
+        <div>
+          <p class="eyebrow case-category" data-en="A’arif · Smart Traffic Warning System">أعيرف · نظام الإنذار المروري الذكي</p>
+          <h1 class="case-title name-line case-hook"><span data-en="A vehicle stalls around the bend.">مركبة متعطّلة بعد المنعطف.</span> <span data-en="How soon would you know?">متى تنتبه لها؟</span></h1>
+          <p class="case-lead" data-en="A’arif is a concept for ground-level lights that warn drivers before they reach a stalled vehicle.">أعيرف تصوّر لإنذار أرضي ينبّه السائقين قبل وصولهم إلى مركبة متعطّلة.</p>
+          <a href="#simulation" class="button button-primary" data-en="Try the simulation">جرّب المحاكاة</a>
+        </div>
+
+      </div>
+    </div>
+    <section class="simulation" id="simulation" data-warning-state="active" aria-labelledby="simulation-title" tabindex="-1">
+    <h2 class="chapter-heading" id="simulation-title" data-en="Traffic warning simulation">محاكاة الإنذار المروري</h2>
+    <p class="simulation-description" data-en="Play the simulation to see the approaching vehicle slow in the warning zone, or move it yourself with the slider.">شغّل المحاكاة وشاهد المركبة القادمة تبطئ عند التحذير. تقدر تحرّكها بنفسك بالمنزلق.</p>
+    <figure class="simulation-stage">
+      <svg id="traffic-diagram" class="simulation-svg" role="img" aria-labelledby="road-diagram-title" aria-describedby="road-diagram-description traffic-status" viewBox="0 0 900 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <title id="road-diagram-title" data-en="Roadway warning diagram">تصوّر الإنذار الأرضي على الطريق</title>
+        <desc id="road-diagram-description" data-en="The approaching vehicle travels from left to right. When the warning is active, the yellow warning zone appears before the red hazard zone.">تسير المركبة القادمة من اليسار إلى اليمين. عند تفعيل الإنذار تظهر منطقة التحذير الصفراء قبل منطقة الخطر الحمراء.</desc>
+        <rect x="24" y="28" width="852" height="164" rx="20" fill="#292523" stroke="#62564e"/>
+        <path d="M52 48h796M52 172h796" stroke="#82766d" stroke-width="2"/>
+        <path d="M52 105h796" stroke="#76675f" stroke-width="2" stroke-dasharray="21 15"/>
+        <path d="M87 76h94m-12-9 12 9-12 9" fill="none" stroke="#c0b4aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="traffic-zone traffic-zone--warning" x="246" y="115" width="369" height="48" rx="10"/>
+        <rect class="traffic-zone traffic-zone--danger" x="629" y="115" width="136" height="48" rx="10"/>
+        <path class="traffic-lights traffic-lights--warning" d="M258 121h346M258 157h346"/>
+        <path class="traffic-lights traffic-lights--danger" d="M640 121h115M640 157h115"/>
+        <g id="approaching-vehicle" transform="translate(188.8 139)">
+          <rect x="-31" y="-11" width="62" height="22" rx="8" fill="#f2f0e9"/>
+          <path d="M-8 -8h20l8 4v8l-8 4H-8z" fill="#6c574d"/>
+        </g>
+        <g class="traffic-stall" transform="translate(697 139)">
+          <rect x="-32" y="-11" width="64" height="22" rx="8" fill="#ff897f" stroke="#fbded8" stroke-width="1.5"/>
+          <path d="M-10 -8h21l9 4v8l-9 4H-10z" fill="#622b26"/>
+        </g>
+      </svg>
+      <dl class="simulation-zones" dir="ltr">
+        <div class="simulation-zone simulation-zone--warning" dir="auto">
+          <dt data-en="Warning zone">منطقة التحذير</dt>
+          <dd data-en="Yellow lights on the approach">أصفر قبل موقع المركبة</dd>
+        </div>
+        <div class="simulation-zone simulation-zone--danger" dir="auto">
+          <dt data-en="Hazard zone">منطقة الخطر</dt>
+          <dd data-en="Red lights at the stalled vehicle">أحمر عند المركبة المتعطّلة</dd>
+        </div>
+      </dl>
+    </figure>
+    <div class="simulation-controls" hidden>
+      <div class="simulation-actions">
+        <button class="button button-primary simulation-play" id="play-warning-demo" type="button" aria-controls="traffic-diagram">
+          <span data-play-label data-en="Play simulation">تشغيل المحاكاة</span>
+          <span data-pause-label hidden data-en="Pause movement">إيقاف الحركة</span>
+        </button>
+        <button class="button simulation-toggle" id="toggle-warning" type="button" aria-controls="traffic-diagram traffic-status">
+          <span data-warning-copy="active" data-en="Clear the hazard">أزل الخطر</span>
+          <span data-warning-copy="normal" hidden data-en="Simulate a stalled vehicle">حاكِ تعطّل مركبة</span>
+        </button>
+      </div>
+      <div class="simulation-slider">
+        <label for="vehicle-position" data-en="Approaching vehicle position">موقع المركبة القادمة</label>
+        <input type="range" id="vehicle-position" min="0" max="68" value="14" dir="ltr">
+      </div>
+    </div>
+    <p id="traffic-status" class="simulation-status" role="status" aria-atomic="true">
+      <span data-warning-copy="active" data-en="Warning active. A stalled vehicle is ahead.">الإنذار نشط لوجود مركبة متعطّلة.</span>
+      <span data-warning-copy="normal" hidden data-en="The hazard has cleared and the road has returned to normal.">زالت المركبة المتعطّلة وعاد الطريق إلى وضعه الطبيعي.</span>
+    </p>
+  </section>
+
+
+    <div class="case-body">
+      <section class="contribution" aria-labelledby="contribution-title">
+          <h2 id="contribution-title" data-en="My Contribution">مساهمتي</h2>
+          <p data-en="I’m developing the A’arif concept and exploring how sensors and ground-level lighting could provide earlier warnings on roads.">أعمل على تطوير تصوّر أعيرف ودراسة توظيف الحساسات والإضاءة الأرضية في الإنذار المبكر على الطرق.</p>
+          <p class="attribution" data-en="The project name and tagline are proposed. This overview keeps technical and software implementation details confidential.">اسم المشروع وشعاره مقترحان. تُعرض الفكرة العامة مع الحفاظ على سرية تفاصيل التنفيذ التقنية والبرمجية.</p>
+
+        </section>
+      <section class="case-block">
+        <h2 data-en="About the project">عن المشروع</h2>
+        <p data-en="A’arif aims to improve road safety and reduce collisions involving stopped vehicles. The concept uses sensors and ground-level LEDs to warn approaching drivers, giving them time to slow down and respond before reaching the hazard.">يهدف أعيرف إلى تعزيز السلامة المرورية والحد من حوادث الاصطدام بالمركبات المتوقفة. يعتمد التصوّر على الحساسات وإضاءة LED أرضية لتحذير السائقين قبل الوصول إلى موقع المركبة، ومنحهم وقتًا لخفض السرعة والتصرّف مبكرًا.</p>
+      </section>
+      <section class="case-block">
+        <h2 data-en="The problem">المشكلة</h2>
+        <p data-en="Drivers may spot a stalled vehicle too late, especially on highways, at bends, on dark roads, or in weather that limits visibility. That delay increases the risk of a collision.">قد يتأخر السائق في ملاحظة مركبة متعطّلة أمامه، خصوصًا على الطرق السريعة والمنعطفات والطرق المظلمة أو في طقس يحدّ من الرؤية. تأخّر الانتباه يزيد احتمالية وقوع حادث.</p>
+      </section><section class="case-block">
+        <h2 data-en="How A’arif works">كيف يعمل أعيرف؟</h2>
+        <p data-en="Sensors and ground-level LEDs are placed along the road. When the system detects a vehicle stopped unexpectedly, it activates the warning automatically.">تُوزَّع الحساسات ووحدات LED الأرضية على امتداد الطريق. عند رصد مركبة متوقفة بشكل غير اعتيادي، يُفعّل النظام التحذير تلقائيًا.</p>
+        <ul class="case-points"><li data-en="Red marks the stalled vehicle and the hazard zone.">الأحمر يحدّد موقع المركبة المتعطّلة ومنطقة الخطر.</li><li data-en="Yellow lights up behind the stalled vehicle, along the approach, to warn drivers before they reach it.">الأصفر يضيء خلف المركبة المتعطّلة، في مسار اقتراب السائقين، لينبّههم قبل الوصول إليها.</li><li data-en="When the hazard clears, the warnings switch off and the road returns to normal.">عند زوال الخطر، تنطفئ إشارات التحذير ويعود الطريق إلى الوضع الطبيعي.</li></ul>
+      </section><section class="case-block">
+        <h2 data-en="Project goals">أهداف المشروع</h2>
+        <ul class="case-points"><li data-en="Reduce collisions involving stalled vehicles and protect drivers and passengers.">الحد من حوادث تعطل المركبات وحماية السائقين والركّاب.</li><li data-en="Provide early, automatic warnings and reduce reliance on manual alerts.">توفير إنذار مبكر يعمل تلقائيًا وتقليل الاعتماد على التحذيرات اليدوية.</li><li data-en="Improve road safety and upgrade road infrastructure with smart technology.">تحسين السلامة المرورية وتطوير البنية التحتية للطرق بالتقنيات الذكية.</li><li data-en="Contribute to the objectives of Saudi Vision 2030.">المساهمة في تحقيق مستهدفات رؤية السعودية 2030.</li></ul>
+      </section><section class="case-block">
+        <h2 data-en="Project advantages">مميزات المشروع</h2>
+        <p data-en="The concept delivers an early warning to drivers through the road itself. It activates automatically and requires no action by the driver, mobile app, or extra in-vehicle equipment.">يوصل التصوّر التحذير إلى السائقين مبكرًا عبر الطريق نفسه. يعمل التنبيه تلقائيًا، دون الحاجة إلى تدخّل السائق أو تطبيق إلكتروني أو أجهزة إضافية داخل المركبة.</p>
+      </section><section class="case-block">
+        <h2 data-en="Potential beneficiaries">الفئات المستفيدة</h2>
+        <p data-en="The Roads General Authority, the General Department of Traffic, municipalities, road operators and maintenance companies, smart city projects, and road users.">الهيئة العامة للطرق، والإدارة العامة للمرور، والأمانات والبلديات، وشركات تشغيل وصيانة الطرق، ومشاريع المدن الذكية، ومستخدمو الطرق.</p>
+      </section><section class="case-block">
+        <h2 data-en="Future development">التطوير المستقبلي</h2>
+        <p data-en="Future work could connect A’arif to traffic control centers and notify the relevant authorities when a stalled vehicle is detected. Solar power and AI are also areas for exploring improvements in efficiency.">يمكن ربط أعيرف بمراكز التحكم المروري وإشعار الجهات المختصة عند رصد مركبة متعطّلة. وتشمل مسارات الدراسة استخدام الطاقة الشمسية والذكاء الاصطناعي لتحسين كفاءة النظام.</p>
+      </section><section class="case-block">
+        <h2 data-en="Commercial potential">القيمة الاستثمارية</h2>
+        <p data-en="The concept addresses an existing road safety problem and could become a scalable commercial product. Deployment would require testing, validation of stalled vehicle detection accuracy, and approval under road safety requirements.">يعالج التصوّر مشكلة مرورية قائمة ويمكن تطويره إلى منتج تجاري قابل للتوسع. يتطلب التطبيق اختبار النظام والتحقق من دقة اكتشاف المركبات المتعطّلة واعتماده وفق اشتراطات السلامة المرورية.</p>
+      </section><section class="case-block">
+        <h2 data-en="Project vision">رؤية المشروع</h2>
+        <p data-en="Safer, smarter roads with proactive systems that help protect lives and property.">طرق أكثر أمانًا وذكاءً، تستخدم أنظمة استباقية تُسهم في حماية الأرواح والممتلكات.</p>
+      </section>
+      <p class="case-tagline" data-en="“The road warns you before you reach the danger.”">«الطريق ينبهك قبل أن يصل إليك الخطر»</p>
+      <div class="inline-links"><a href="../about.html#focus-engineering" class="text-link" data-en="Engineering &amp; development">الهندسة والتطوير</a><a href="./diabetes-awareness.html" class="text-link" data-en="Explore learning through play">استكشف التعلّم باللعب</a></div>
+    </div>
+  </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <div class="footer-name">© 2026 <span data-en="Sheikha Alomair">شيخة العمير</span></div>
+    <a class="text-link" href="https://www.linkedin.com/in/sheikha-alomair-7531922a0/" target="_blank" rel="noopener noreferrer" aria-label="لينكدإن، يفتح في تبويب جديد" data-en-label="LinkedIn, opens in a new tab" lang="en">LinkedIn</a>
+    <a class="text-link back-to-top" href="#home" data-en="Back to top">العودة للأعلى</a>
+    <div class="footer-rights">
+      <p data-en="All rights reserved for Sheikha Alomair’s original content. Rights to collaborative and third-party material belong to their respective owners.">جميع الحقوق محفوظة للمحتوى الأصلي لشيخة العمير. تعود حقوق المواد التعاونية ومواد الأطراف الأخرى إلى أصحابها.</p>
+    </div>
+  </footer>
+</body>
+</html>

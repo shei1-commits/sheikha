@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="المركز الإعلامي | Media Center">
+  <meta name="theme-color" content="#F2F0E9">
+  <title data-en="Media Center | Sheikha Alomair">المركز الإعلامي | شيخة العمير</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" integrity="sha384-h6zo6Nbz0CultxaDNfNd46L8WMyvkfqZMQ5AuajkUEkfadkUQm7ta43zXlOWqz9S">
+  <script type="module" src="./site.js" integrity="sha384-VLBMwtK2CBtmrKpvVyS/eb3NZ7MRx1shyeMfsFqqWzFhymx9/YICDB4kQUwhvx2S"></script>
+  <script defer src="./vendor/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
+  <script defer src="./vendor/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+  <script defer src="./motion.js" integrity="sha384-rN9BzVNMBEuDaIAYSxKZP9MJ7UO/pv3xhD3f2lyPcEkGzl2UCoKTxu+qEzUprCok"></script>
+  <script type="module" src="./media.js" integrity="sha384-rtGHDA2X36HtxeToqm7gI3Ov/Zr6ET/TaMf0aSLiFjZ5QyGJMnps0U1YXkRYgeBE"></script>
+</head>
+<body id="home" class="inner-page">
+  <a class="skip-link" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="./index.html#home" aria-label="شيخة العمير، الرئيسية" data-en-label="Sheikha Alomair, home">
+        <span aria-hidden="true" dir="ltr">S<span>.</span>A</span>
+      </a>
+      <nav class="desktop-nav" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+        <a href="./index.html#work" data-en="Projects">المشاريع</a>
+        <a href="./index.html#journey" data-en="Impact">الأثر</a>
+        <a href="./index.html#about" data-en="About">عنّي</a>
+        <a href="./index.html#media" data-en="News">الأخبار</a>
+        <a href="./index.html#contact" class="nav-contact" data-en="Contact">التواصل</a>
+      </nav>
+      <div class="header-controls">
+        <button id="language" class="language-button" type="button" lang="en" aria-label="Switch to English" hidden>EN</button>
+        <button id="open-menu" class="menu-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false" hidden>
+          <span data-en="Menu">القائمة</span>
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-labelledby="menu-title">
+    <div class="menu-header wrap">
+      <p id="menu-title" data-en="Menu">القائمة</p>
+      <button id="close-menu" class="close-menu" type="button" aria-label="إغلاق القائمة" data-en-label="Close menu" autofocus>×</button>
+    </div>
+    <nav class="menu-links wrap" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+      <a href="./index.html#work" data-en="Projects">المشاريع</a>
+      <a href="./index.html#journey" data-en="Impact">الأثر</a>
+      <a href="./index.html#about" data-en="About">عنّي</a>
+      <a href="./index.html#media" data-en="News">الأخبار</a>
+      <a href="./index.html#contact" data-en="Contact">التواصل</a>
+    </nav>
+  </dialog>
+
+  <main id="main" tabindex="-1">
+<section class="media-section" id="media" aria-labelledby="media-title" tabindex="-1">
+    <div class="wrap portfolio-section">
+      <h1 class="section-heading" id="media-title" data-reveal data-en="Media Center">المركز الإعلامي</h1>
+      <div class="media-filters" aria-label="تصفية المنشورات" data-en-label="Filter stories" role="group" hidden>
+        <button type="button" data-media-filter="all" aria-pressed="true" data-en="All">الكل</button>
+        <button type="button" data-media-filter="career" aria-pressed="false" data-en="Career news">مستجدات مهنية</button><button type="button" data-media-filter="projects" aria-pressed="false" data-en="Project updates">المشاريع</button><button type="button" data-media-filter="leadership" aria-pressed="false" data-en="Leadership &amp; initiatives">القيادة والمبادرات</button><button type="button" data-media-filter="events" aria-pressed="false" data-en="Events">الفعاليات</button><button type="button" data-media-filter="recognition" aria-pressed="false" data-en="Recognition">التكريمات</button><button type="button" data-media-filter="teaching" aria-pressed="false" data-en="Teaching">التدريب</button><button type="button" data-media-filter="coverage" aria-pressed="false" data-en="Media coverage">التغطيات</button>
+      </div>
+      <div class="story-grid">
+        <article class="story story--lead" id="story-jodayn" data-story-category="career" data-reveal>
+          <p class="story-category" data-en="Career news">مستجدات مهنية</p>
+          <h3 data-en="Starting cooperative training at JODAYN">بداية التدريب التعاوني في جودين</h3>
+          <p class="story-summary" data-en="Sheikha Alomair joined JODAYN’s Business Automation Track in 2026 to gain hands-on experience with digital business solutions.">انضمّت شيخة العمير إلى مسار أتمتة الأعمال في جودين عام 2026 لاكتساب خبرة تطبيقية في الحلول التقنية لبيئات الأعمال.</p>
+
+
+          <div class="inline-links">
+            <a href="./experience.html#experience-jodayn" class="text-link" data-en="Professional experience">الخبرة المهنية</a>
+            <a href="https://lnkd.in/p/dV-XWKiN" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article><article class="story" id="story-bootcamp" data-story-category="teaching" data-reveal>
+          <p class="story-category" data-en="Teaching">التدريب</p>
+          <h3 data-en="From a game idea to a digital experience">من فكرة اللعبة إلى التجربة الرقمية</h3>
+          <p class="story-summary" data-en="Sheikha helped deliver the Digital Game Development &amp; Environmental Simulation Bootcamp and mentored students as they built experiences in Unreal Engine.">ساهمت شيخة في تقديم معسكر تطوير الألعاب الرقمية والمحاكاة البيئية والإشراف على الطالبات أثناء تطوير تجاربهن باستخدام Unreal Engine.</p>
+
+
+          <div class="inline-links">
+            <a href="./teaching.html#teaching" class="text-link" data-en="Teaching and mentorship">تجربة التدريب والإرشاد</a>
+            <a href="https://lnkd.in/p/dajThQYP" class="text-link" target="_blank" rel="noopener noreferrer" data-en="First bootcamp post">منشور المعسكر الأول</a><a href="https://lnkd.in/p/ddqgdaur" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Second bootcamp post">منشور المعسكر الثاني</a>
+          </div>
+        </article><article class="story" id="story-newsletter" data-story-category="coverage" data-reveal>
+          <p class="story-category" data-en="Media coverage">التغطيات</p>
+          <h3 data-en="The game bootcamp in the college newsletter">معسكر الألعاب في نشرة الكلية</h3>
+          <p class="story-summary" data-en="The fifth issue of the University of Hail’s College of Computer Science and Engineering newsletter featured the launch of the Digital Game Development &amp; Environmental Simulation Bootcamp.">تناول الإصدار الخامس من نشرة كلية علوم وهندسة الحاسب بجامعة حائل إطلاق معسكر تطوير الألعاب الرقمية والمحاكاة البيئية.</p>
+
+          <p class="story-source" data-en="Source · College newsletter, fifth issue for the 2025–2026 academic year">المصدر · نشرة الكلية، الإصدار الخامس للعام الجامعي 2025–2026</p>
+          <div class="inline-links">
+            <a href="./teaching.html#teaching" class="text-link" data-en="About the bootcamp">عن المعسكر</a>
+
+          </div>
+        </article><article class="story" id="story-ux" data-story-category="leadership" data-reveal>
+          <p class="story-category" data-en="Leadership &amp; initiatives">القيادة والمبادرات</p>
+          <h3 data-en="A UI/UX hackathon through FAB LAB HAIL">هاكاثون UI/UX عبر مجتمع فاب لاب</h3>
+          <p class="story-summary" data-en="FAB LAB HAIL organized a UI/UX design hackathon on Discord, with Sheikha contributing as vice president and organizer.">نظّم نادي فاب لاب حائل هاكاثون تصميم الواجهات وتجربة المستخدم عبر Discord، بمساهمة شيخة في التنظيم من موقعها نائبةً للرئيس.</p>
+
+
+          <div class="inline-links">
+            <a href="./contributions.html#initiative-ux" class="text-link" data-en="The initiative">المبادرة</a>
+            <a href="https://lnkd.in/p/dYbAvjaw" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article><article class="story" id="story-race" data-story-category="projects" data-reveal>
+          <p class="story-category" data-en="Project updates">المشاريع</p>
+          <h3 data-en="Showcasing Hail Race 2">استعراض لعبة سباق حائل 2</h3>
+          <p class="story-summary" data-en="Sheikha took part in a team showcase of a digital racing game inspired by Hail and built around interactive simulation.">شاركت شيخة ضمن فريق قدّم لعبة سباقات رقمية تستلهم بيئة حائل وتستكشف المحاكاة التفاعلية.</p>
+
+
+          <div class="inline-links">
+            <a href="./projects/hail-race-2.html" class="text-link" data-en="Hail Race 2">سباق حائل 2</a>
+            <a href="https://lnkd.in/p/dWzUpdPr" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article><article class="story" id="story-diabetes" data-story-category="projects" data-reveal>
+          <p class="story-category" data-en="Project updates">المشاريع</p>
+          <h3 data-en="An educational game for World Diabetes Day">لعبة تعليمية في اليوم العالمي للسكري</h3>
+          <p class="story-summary" data-en="Sheikha presented a game to the University of Hail’s College of Nursing that helps children learn about the pancreas and healthy eating through play.">قدّمت شيخة لكلية التمريض بجامعة حائل تجربة رقمية تساعد الأطفال على التعرّف إلى وظيفة البنكرياس والعادات الغذائية الصحية من خلال اللعب.</p>
+
+
+          <div class="inline-links">
+            <a href="./projects/diabetes-awareness.html" class="text-link" data-en="The learning experience">تفاصيل التجربة</a>
+            <a href="https://lnkd.in/p/dpkvPY9q" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article><article class="story" id="story-college" data-story-category="events" data-reveal>
+          <p class="story-category" data-en="Events">الفعاليات</p>
+          <h3 data-en="Showcasing student innovation">استعراض ابتكارات الطالبات</h3>
+          <p class="story-summary" data-en="Sheikha represented the College of Computer Science and Engineering at an academic event, presenting students’ projects and contributions.">مثّلت شيخة كلية علوم وهندسة الحاسب في لقاء أكاديمي عرضت فيه مشاريع الطالبات ومساهماتهن.</p>
+
+
+          <div class="inline-links">
+            <a href="./contributions.html#initiative-showcase" class="text-link" data-en="College representation">تمثيل الكلية</a>
+            <a href="https://lnkd.in/p/dmMr3fMn" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article><article class="story" id="story-space" data-story-category="events" data-reveal>
+          <p class="story-category" data-en="Events">الفعاليات</p>
+          <h3 data-en="Organizing the University of Hail Space Hackathon">تنظيم هاكاثون الفضاء بجامعة حائل</h3>
+          <p class="story-summary" data-en="Sheikha helped organize the University of Hail’s Space Hackathon during World Space Week.">ساهمت شيخة في تنظيم هاكاثون الفضاء، ضمن فعاليات أسبوع الفضاء العالمي.</p>
+
+
+          <div class="inline-links">
+            <a href="./contributions.html#initiative-space" class="text-link" data-en="Event organization">تفاصيل المشاركة</a>
+            <a href="https://lnkd.in/p/dacDVpyV" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article><article class="story" id="story-naqlthon" data-story-category="leadership" data-reveal>
+          <p class="story-category" data-en="Leadership &amp; initiatives">القيادة والمبادرات</p>
+          <h3 data-en="NaqlThon 5 ambassadorship">سفارة نقلثون 5</h3>
+          <p class="story-summary" data-en="As a university ambassador, Sheikha introduced students to NaqlThon 5 and opportunities to participate in transportation innovation.">عرّفت شيخة الطلبة بهاكاثون نقلثون 5 وفرص المشاركة في الابتكار بقطاع النقل، ضمن دورها سفيرةً جامعية.</p>
+
+
+          <div class="inline-links">
+            <a href="./contributions.html#initiative-naqlthon" class="text-link" data-en="University ambassadorship">دور السفارة الجامعية</a>
+            <a href="https://lnkd.in/p/dfadGCbf" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article><article class="story" id="story-recognition" data-story-category="recognition" data-reveal>
+          <p class="story-category" data-en="Recognition">التكريمات</p>
+          <h3 data-en="Recognition from the College of Computer Science and Engineering">تكريم من كلية علوم وهندسة الحاسب</h3>
+          <p class="story-summary" data-en="Sheikha documented her recognition from the University of Hail’s College of Computer Science and Engineering in a LinkedIn post.">وثّقت شيخة تكريمها من كلية علوم وهندسة الحاسب بجامعة حائل في منشور على لينكدإن.</p>
+
+
+          <div class="inline-links">
+            <a href="./recognition.html#award-university" class="text-link" data-en="University recognition">التكريم الجامعي</a>
+            <a href="https://lnkd.in/p/dv876Jn9" class="text-link" target="_blank" rel="noopener noreferrer" data-en="Original LinkedIn post">المنشور الأصلي على لينكدإن</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <div class="footer-name">© 2026 <span data-en="Sheikha Alomair">شيخة العمير</span></div>
+    <a class="text-link" href="https://www.linkedin.com/in/sheikha-alomair-7531922a0/" target="_blank" rel="noopener noreferrer" aria-label="لينكدإن، يفتح في تبويب جديد" data-en-label="LinkedIn, opens in a new tab" lang="en">LinkedIn</a>
+    <a class="text-link back-to-top" href="#home" data-en="Back to top">العودة للأعلى</a>
+    <div class="footer-rights">
+      <p data-en="All rights reserved for Sheikha Alomair’s original content. Rights to collaborative and third-party material belong to their respective owners.">جميع الحقوق محفوظة للمحتوى الأصلي لشيخة العمير. تعود حقوق المواد التعاونية ومواد الأطراف الأخرى إلى أصحابها.</p>
+    </div>
+  </footer>
+</body>
+</html>

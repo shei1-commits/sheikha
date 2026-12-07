@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="نبذة | About">
+  <meta name="theme-color" content="#F2F0E9">
+  <title data-en="About | Sheikha Alomair">نبذة | شيخة العمير</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" integrity="sha384-h6zo6Nbz0CultxaDNfNd46L8WMyvkfqZMQ5AuajkUEkfadkUQm7ta43zXlOWqz9S">
+  <script type="module" src="./site.js" integrity="sha384-VLBMwtK2CBtmrKpvVyS/eb3NZ7MRx1shyeMfsFqqWzFhymx9/YICDB4kQUwhvx2S"></script>
+  <script defer src="./vendor/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
+  <script defer src="./vendor/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+  <script defer src="./motion.js" integrity="sha384-rN9BzVNMBEuDaIAYSxKZP9MJ7UO/pv3xhD3f2lyPcEkGzl2UCoKTxu+qEzUprCok"></script>
+
+</head>
+<body id="home" class="inner-page">
+  <a class="skip-link" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="./index.html#home" aria-label="شيخة العمير، الرئيسية" data-en-label="Sheikha Alomair, home">
+        <span aria-hidden="true" dir="ltr">S<span>.</span>A</span>
+      </a>
+      <nav class="desktop-nav" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+        <a href="./index.html#work" data-en="Projects">المشاريع</a>
+        <a href="./index.html#journey" data-en="Impact">الأثر</a>
+        <a href="./index.html#about" data-en="About">عنّي</a>
+        <a href="./index.html#media" data-en="News">الأخبار</a>
+        <a href="./index.html#contact" class="nav-contact" data-en="Contact">التواصل</a>
+      </nav>
+      <div class="header-controls">
+        <button id="language" class="language-button" type="button" lang="en" aria-label="Switch to English" hidden>EN</button>
+        <button id="open-menu" class="menu-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false" hidden>
+          <span data-en="Menu">القائمة</span>
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-labelledby="menu-title">
+    <div class="menu-header wrap">
+      <p id="menu-title" data-en="Menu">القائمة</p>
+      <button id="close-menu" class="close-menu" type="button" aria-label="إغلاق القائمة" data-en-label="Close menu" autofocus>×</button>
+    </div>
+    <nav class="menu-links wrap" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+      <a href="./index.html#work" data-en="Projects">المشاريع</a>
+      <a href="./index.html#journey" data-en="Impact">الأثر</a>
+      <a href="./index.html#about" data-en="About">عنّي</a>
+      <a href="./index.html#media" data-en="News">الأخبار</a>
+      <a href="./index.html#contact" data-en="Contact">التواصل</a>
+    </nav>
+  </dialog>
+
+  <main id="main" tabindex="-1">
+<section class="manifesto" id="about" aria-labelledby="about-title" tabindex="-1">
+    <div class="wrap manifesto-inner">
+      <p class="eyebrow manifesto-label" data-reveal data-en="About">نبذة</p>
+      <div>
+        <h1 id="about-title" data-reveal>
+          <span data-en="Understand the need.">أفهم الاحتياج.</span>
+          <strong class="manifesto-accent" data-en="Design for impact.">وأصمّم للأثر.</strong>
+        </h1>
+        <p class="manifesto-copy" data-reveal data-en="I’m Sheikha Alomair, a computer engineering undergraduate and independent game developer. I design learning experiences through play and lead the project team at the Programming and Development Club, where I help students turn ideas into projects they can present. I also serve as vice president of FAB LAB HAIL.">أنا شيخة العمير، طالبة هندسة حاسب ومطوّرة ألعاب مستقلة. أصمّم تجارب للتعلّم باللعب، وأقود فريق المشاريع في نادي البرمجة والتطوير، حيث أساعد الطلاب على تحويل أفكارهم إلى مشاريع قابلة للعرض. وأعمل نائبةً لرئيس فاب لاب حائل.</p>
+        <p class="manifesto-copy" data-reveal data-en="I’m undertaking cooperative training in business automation at JODAYN. In my projects and initiatives, I bring together engineering, design, and team leadership to turn ideas into solutions and experiences that meet real needs.">أخوض التدريب التعاوني في جودين ضمن مسار أتمتة الأعمال. وفي مشاريعي ومبادراتي، أجمع بين التفكير الهندسي والتصميم وقيادة الفرق لتحويل الأفكار إلى حلول وتجارب تلبّي احتياجًا حقيقيًا.</p>
+        <div class="education" data-reveal>
+          <h3 data-en="Education">التعليم</h3>
+          <p data-en="Bachelor of Computer Engineering (in progress) · College of Computer Science and Engineering, University of Hail">بكالوريوس هندسة الحاسب (قيد الدراسة) · كلية علوم وهندسة الحاسب، جامعة حائل</p>
+          <p data-en="My studies focus on programming, systems engineering, and interactive applications.">أركّز في دراستي على البرمجة وهندسة الأنظمة والتطبيقات التفاعلية.</p>
+        </div>
+      </div>
+    </div>
+  </section><section class="wrap portfolio-section focus-section" id="focus" aria-labelledby="focus-title">
+    <h2 class="section-heading" id="focus-title" data-reveal data-en="Areas of focus">مجالات العمل والاهتمام</h2>
+    <div class="focus-list"><article class="focus-entry" id="focus-engineering" data-reveal>
+      <h3 data-en="Engineering &amp; development">الهندسة والتطوير</h3>
+      <p data-en="Programming in Python, C++, and JavaScript, systems engineering, embedded systems, web development, interactive applications, and analytical problem-solving.">البرمجة باستخدام Python وC++ وJavaScript، وهندسة الأنظمة والأنظمة المضمّنة، وتطوير الويب والتطبيقات التفاعلية، وحل المشكلات بالتفكير التحليلي.</p>
+      <div class="inline-links"><a href="./projects/smart-road-lighting.html" class="text-link" data-en="A’arif">أعيرف</a></div>
+    </article><article class="focus-entry" id="focus-iot" data-reveal>
+      <h3 data-en="Internet of Things">إنترنت الأشياء</h3>
+      <p data-en="IoT fundamentals and their application in sensor-based systems.">أساسيات إنترنت الأشياء وتطبيقاتها في الأنظمة المعتمدة على الحساسات.</p>
+      <div class="inline-links"><a href="./projects/forest-fire-sensors.html" class="text-link" data-en="Forest fire sensing project">مشروع استشعار حرائق الغابات</a></div>
+    </article><article class="focus-entry" id="focus-ai" data-reveal>
+      <h3 data-en="Artificial intelligence">الذكاء الاصطناعي</h3>
+      <p data-en="Machine learning, MLOps, agentic AI, prompt engineering, and AI ethics.">تعلّم الآلة، MLOps، الذكاء الاصطناعي الوكيلي، هندسة الأوامر، وأخلاقيات الذكاء الاصطناعي.</p>
+      <div class="inline-links"><a href="./recognition.html#credential-mlops" class="text-link" data-en="MLOps credential">شهادة MLOps</a><a href="./recognition.html#credential-agentic" class="text-link" data-en="IBM SkillsBuild">IBM SkillsBuild</a></div>
+    </article><article class="focus-entry" id="focus-product" data-reveal>
+      <h3 data-en="Product development &amp; design">تطوير المنتجات والتصميم</h3>
+      <p data-en="UI/UX, design thinking, prototyping, and interactive experiences.">تصميم الواجهات وتجربة المستخدم، التفكير التصميمي، النماذج الأولية، والتجارب التفاعلية.</p>
+      <div class="inline-links"><a href="./projects/abiya.html" class="text-link" data-en="ABIYA">عَبِيّة</a><a href="./recognition.html#credential-design" class="text-link" data-en="Design Thinking">التفكير التصميمي</a></div>
+    </article><article class="focus-entry" id="focus-games" data-reveal>
+      <h3 data-en="Game development">تطوير الألعاب</h3>
+      <p data-en="Unreal Engine, game design, educational games, and digital simulation.">Unreal Engine، تصميم الألعاب والألعاب التعليمية، والمحاكاة الرقمية.</p>
+      <div class="inline-links"><a href="./teaching.html#teaching" class="text-link" data-en="Game development bootcamp">معسكر الألعاب</a><a href="./projects/hail-race-2.html" class="text-link" data-en="Hail Race 2">سباق حائل 2</a></div>
+    </article><article class="focus-entry" id="focus-automation" data-reveal>
+      <h3 data-en="Business automation">أتمتة الأعمال</h3>
+      <p data-en="Technology-driven business solutions, automation, and digital innovation.">الحلول التقنية للأعمال والأتمتة والابتكار الرقمي.</p>
+      <div class="inline-links"><a href="./experience.html#experience-jodayn" class="text-link" data-en="Training at JODAYN">التدريب في جودين</a></div>
+    </article><article class="focus-entry" id="focus-leadership" data-reveal>
+      <h3 data-en="Leadership &amp; community">القيادة والمجتمع</h3>
+      <p data-en="Team leadership, initiative development, event organization, knowledge sharing, and mentorship.">قيادة الفرق، تطوير المبادرات، تنظيم الفعاليات، مشاركة المعرفة، والإرشاد.</p>
+      <div class="inline-links"><a href="./contributions.html#initiatives" class="text-link" data-en="Initiatives">المبادرات</a></div>
+    </article></div>
+  </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <div class="footer-name">© 2026 <span data-en="Sheikha Alomair">شيخة العمير</span></div>
+    <a class="text-link" href="https://www.linkedin.com/in/sheikha-alomair-7531922a0/" target="_blank" rel="noopener noreferrer" aria-label="لينكدإن، يفتح في تبويب جديد" data-en-label="LinkedIn, opens in a new tab" lang="en">LinkedIn</a>
+    <a class="text-link back-to-top" href="#home" data-en="Back to top">العودة للأعلى</a>
+    <div class="footer-rights">
+      <p data-en="All rights reserved for Sheikha Alomair’s original content. Rights to collaborative and third-party material belong to their respective owners.">جميع الحقوق محفوظة للمحتوى الأصلي لشيخة العمير. تعود حقوق المواد التعاونية ومواد الأطراف الأخرى إلى أصحابها.</p>
+    </div>
+  </footer>
+</body>
+</html>

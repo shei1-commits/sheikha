@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="المشاريع | Projects">
+  <meta name="theme-color" content="#F2F0E9">
+  <title data-en="Projects | Sheikha Alomair">المشاريع | شيخة العمير</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" integrity="sha384-h6zo6Nbz0CultxaDNfNd46L8WMyvkfqZMQ5AuajkUEkfadkUQm7ta43zXlOWqz9S">
+  <script type="module" src="./site.js" integrity="sha384-VLBMwtK2CBtmrKpvVyS/eb3NZ7MRx1shyeMfsFqqWzFhymx9/YICDB4kQUwhvx2S"></script>
+  <script defer src="./vendor/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
+  <script defer src="./vendor/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+  <script defer src="./motion.js" integrity="sha384-rN9BzVNMBEuDaIAYSxKZP9MJ7UO/pv3xhD3f2lyPcEkGzl2UCoKTxu+qEzUprCok"></script>
+
+</head>
+<body id="home" class="inner-page">
+  <a class="skip-link" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="./index.html#home" aria-label="شيخة العمير، الرئيسية" data-en-label="Sheikha Alomair, home">
+        <span aria-hidden="true" dir="ltr">S<span>.</span>A</span>
+      </a>
+      <nav class="desktop-nav" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+        <a href="./index.html#work" data-en="Projects">المشاريع</a>
+        <a href="./index.html#journey" data-en="Impact">الأثر</a>
+        <a href="./index.html#about" data-en="About">عنّي</a>
+        <a href="./index.html#media" data-en="News">الأخبار</a>
+        <a href="./index.html#contact" class="nav-contact" data-en="Contact">التواصل</a>
+      </nav>
+      <div class="header-controls">
+        <button id="language" class="language-button" type="button" lang="en" aria-label="Switch to English" hidden>EN</button>
+        <button id="open-menu" class="menu-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false" hidden>
+          <span data-en="Menu">القائمة</span>
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-labelledby="menu-title">
+    <div class="menu-header wrap">
+      <p id="menu-title" data-en="Menu">القائمة</p>
+      <button id="close-menu" class="close-menu" type="button" aria-label="إغلاق القائمة" data-en-label="Close menu" autofocus>×</button>
+    </div>
+    <nav class="menu-links wrap" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+      <a href="./index.html#work" data-en="Projects">المشاريع</a>
+      <a href="./index.html#journey" data-en="Impact">الأثر</a>
+      <a href="./index.html#about" data-en="About">عنّي</a>
+      <a href="./index.html#media" data-en="News">الأخبار</a>
+      <a href="./index.html#contact" data-en="Contact">التواصل</a>
+    </nav>
+  </dialog>
+
+  <main id="main" tabindex="-1">
+<section class="wrap portfolio-section" id="work" aria-labelledby="work-title" tabindex="-1">
+    <header class="section-topline">
+    <h1 class="section-heading" id="work-title" data-en="All projects">كل المشاريع</h1>
+
+  </header>
+    <div class="project-grid">
+      <article class="project-tile project-tile--feature" data-reveal>
+          <a class="project-link" href="./projects/smart-road-lighting.html" aria-labelledby="tile-title-smart-road-lighting">
+            <div class="project-art project-art--type project-art--road">
+    <div class="project-geometry" aria-hidden="true"><svg class="road-motif" aria-hidden="true" viewBox="0 0 620 360" preserveAspectRatio="xMidYMid slice">
+  <path class="road-trace" d="M-84 342 642 38M-34 390 700 80M-118 291 595-8"/>
+  <path class="road-lights" d="M-5 307 441 120M-48 348 439 144"/>
+  <path class="road-lights road-lights--danger" d="M460 112 561 69M459 136 560 93"/>
+  <path class="road-line" d="M-30 350 635 71"/>
+</svg></div>
+    <h3 class="project-display" id="tile-title-smart-road-lighting" data-en="A’arif">أعيرف</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Computer engineering · Road safety">هندسة الحاسب · السلامة المرورية</p>
+
+              <p class="project-summary" data-en="A proposed system that detects vehicles stopped unexpectedly and warns approaching drivers with red and yellow ground-level LEDs.">تصوّر لنظام يرصد المركبات المتوقفة بشكل غير اعتيادي ويُحذّر السائقين القادمين بإضاءة أرضية حمراء وصفراء.</p>
+              <span class="project-action" data-en="Case study and simulation">دراسة الحالة والمحاكاة</span>
+            </div>
+          </a>
+        </article><article class="project-tile" data-reveal>
+          <a class="project-link" href="./projects/abiya.html" aria-labelledby="tile-title-abiya">
+            <div class="project-art project-art--type project-art--abiya">
+    <div class="project-geometry" aria-hidden="true"><span></span></div>
+    <h3 class="project-display" id="tile-title-abiya" data-en="ABIYA">عَبِيّة</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Collaborative project · Product &amp; game development">مشروع تعاوني · تطوير المنتجات والألعاب</p>
+
+              <p class="project-summary" data-en="An interactive learning experience exploring horse care and the world of equestrianism.">تجربة تعليمية تفاعلية تستكشف العناية بالخيل وعالم الفروسية.</p>
+              <span class="project-action" data-en="Explore project">عن المشروع</span>
+            </div>
+          </a>
+        </article><article class="project-tile" data-reveal>
+          <a class="project-link" href="./projects/hail-race-2.html" aria-labelledby="tile-title-hail-race-2">
+            <div class="project-art project-art--type project-art--race">
+    <div class="project-geometry" aria-hidden="true"><span></span></div>
+    <h3 class="project-display" id="tile-title-hail-race-2" data-en="Hail Race 2">سباق حائل 2</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Collaborative project · Game development &amp; simulation">مشروع تعاوني · تطوير الألعاب والمحاكاة</p>
+
+              <p class="project-summary" data-en="A digital racing game inspired by the landscape of Hail.">لعبة سباقات رقمية تستلهم بيئة حائل.</p>
+              <span class="project-action" data-en="Explore project">عن المشروع</span>
+            </div>
+          </a>
+        </article><article class="project-tile" data-reveal>
+          <a class="project-link" href="./projects/diabetes-awareness.html" aria-labelledby="tile-title-diabetes-awareness">
+            <div class="project-art project-art--type project-art--learn">
+    <div class="project-geometry" aria-hidden="true"><span></span></div>
+    <h3 class="project-display" id="tile-title-diabetes-awareness" data-en="Diabetes Awareness">التوعية بالسكري</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Educational game · Health awareness">لعبة تعليمية · التوعية الصحية</p>
+
+              <p class="project-summary" data-en="An educational experience for children presented to the University of Hail’s College of Nursing for World Diabetes Day.">تجربة تعليمية للأطفال قُدّمت لكلية التمريض بجامعة حائل في اليوم العالمي للسكري.</p>
+              <span class="project-action" data-en="Explore project">عن المشروع</span>
+            </div>
+          </a>
+        </article><article class="project-tile" data-reveal>
+          <a class="project-link" href="./projects/khuta.html" aria-labelledby="tile-title-khuta">
+            <div class="project-art project-art--type project-art--khuta">
+    <div class="project-geometry" aria-hidden="true"><span></span></div>
+    <h3 class="project-display" id="tile-title-khuta" data-en="KHUTA">خُطى</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Team hackathon project · Artificial intelligence">مشروع هاكاثون جماعي · الذكاء الاصطناعي</p>
+
+              <p class="project-summary" data-en="KHUTA took fourth place at the regional AJA AI Hackathon.">المركز الرابع لفريق خُطى في هاكاثون AJA AI على مستوى المنطقة.</p>
+              <span class="project-action" data-en="Explore project">عن المشروع</span>
+            </div>
+          </a>
+        </article><article class="project-tile" data-reveal>
+          <a class="project-link" href="./projects/forest-fire-sensors.html" aria-labelledby="tile-title-forest-fire-sensors">
+            <div class="project-art project-art--type project-art--forest">
+    <div class="project-geometry" aria-hidden="true"><span></span></div>
+    <h3 class="project-display" id="tile-title-forest-fire-sensors" data-en="Forest Fire Sensing">استشعار حرائق الغابات</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Internet of Things · 2024–Present">إنترنت الأشياء · 2024–الآن</p>
+
+              <p class="project-summary" data-en="A smart sensor system for early forest fire detection.">نظام ذكي يعتمد على الحساسات للكشف المبكر عن حرائق الغابات.</p>
+              <span class="project-action" data-en="Explore project">عن المشروع</span>
+            </div>
+          </a>
+        </article>
+    </div>
+
+  </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <div class="footer-name">© 2026 <span data-en="Sheikha Alomair">شيخة العمير</span></div>
+    <a class="text-link" href="https://www.linkedin.com/in/sheikha-alomair-7531922a0/" target="_blank" rel="noopener noreferrer" aria-label="لينكدإن، يفتح في تبويب جديد" data-en-label="LinkedIn, opens in a new tab" lang="en">LinkedIn</a>
+    <a class="text-link back-to-top" href="#home" data-en="Back to top">العودة للأعلى</a>
+    <div class="footer-rights">
+      <p data-en="All rights reserved for Sheikha Alomair’s original content. Rights to collaborative and third-party material belong to their respective owners.">جميع الحقوق محفوظة للمحتوى الأصلي لشيخة العمير. تعود حقوق المواد التعاونية ومواد الأطراف الأخرى إلى أصحابها.</p>
+    </div>
+  </footer>
+</body>
+</html>

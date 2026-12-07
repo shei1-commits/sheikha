@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="شيخة العمير، طالبة هندسة حاسب. جرّب محاكاة أعيرف للإنذار المروري واكتشف مشاريعها. Explore Sheikha Alomair’s projects and A’arif’s traffic warning simulation.">
+  <meta name="theme-color" content="#F2F0E9">
+  <title data-en="Sheikha Alomair | Computer Engineering Undergraduate">شيخة العمير | طالبة هندسة حاسب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" integrity="sha384-h6zo6Nbz0CultxaDNfNd46L8WMyvkfqZMQ5AuajkUEkfadkUQm7ta43zXlOWqz9S">
+  <script type="module" src="./site.js" integrity="sha384-VLBMwtK2CBtmrKpvVyS/eb3NZ7MRx1shyeMfsFqqWzFhymx9/YICDB4kQUwhvx2S"></script>
+  <script defer src="./vendor/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
+  <script defer src="./vendor/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+  <script defer src="./motion.js" integrity="sha384-rN9BzVNMBEuDaIAYSxKZP9MJ7UO/pv3xhD3f2lyPcEkGzl2UCoKTxu+qEzUprCok"></script>
+  <script type="module" src="./sculpture.js" integrity="sha384-XBTa4hzQS5ko94NMziob95bYAogGt3lx5f5mjABWi6Wo4PliG8nMOa7V2qpnE7fu"></script>
+</head>
+<body id="home" class="homepage">
+  <a class="skip-link" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="شيخة العمير، الرئيسية" data-en-label="Sheikha Alomair, home">
+        <span aria-hidden="true" dir="ltr">S<span>.</span>A</span>
+      </a>
+      <nav class="desktop-nav" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+        <a href="#work" data-en="Projects">المشاريع</a>
+        <a href="#journey" data-en="Impact">الأثر</a>
+        <a href="#about" data-en="About">عنّي</a>
+        <a href="#media" data-en="News">الأخبار</a>
+        <a href="#contact" class="nav-contact" data-en="Contact">التواصل</a>
+      </nav>
+      <div class="header-controls">
+        <button id="language" class="language-button" type="button" lang="en" aria-label="Switch to English" hidden>EN</button>
+        <button id="open-menu" class="menu-toggle" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false" hidden>
+          <span data-en="Menu">القائمة</span>
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-labelledby="menu-title">
+    <div class="menu-header wrap">
+      <p id="menu-title" data-en="Menu">القائمة</p>
+      <button id="close-menu" class="close-menu" type="button" aria-label="إغلاق القائمة" data-en-label="Close menu" autofocus>×</button>
+    </div>
+    <nav class="menu-links wrap" aria-label="التنقّل الرئيسي" data-en-label="Main navigation">
+      <a href="#work" data-en="Projects">المشاريع</a>
+      <a href="#journey" data-en="Impact">الأثر</a>
+      <a href="#about" data-en="About">عنّي</a>
+      <a href="#media" data-en="News">الأخبار</a>
+      <a href="#contact" data-en="Contact">التواصل</a>
+    </nav>
+  </dialog>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow hero-topics" data-en="Computer Engineering Undergraduate">طالبة هندسة حاسب</p>
+        <h1 id="name">
+          <span class="name-line"><span data-en="Sheikha">شيخة</span></span>
+          <span class="name-line name-accent"><span data-en="Alomair.">العمير.</span></span>
+        </h1>
+        <p class="hero-intro" data-en="I build games and experiences that make learning interactive.">أطوّر ألعابًا وتجارب تجعل التعلّم تفاعليًا.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work" data-en="Explore my work">استكشف المشاريع</a>
+          <a class="text-link" href="./projects/smart-road-lighting.html#simulation" data-en="Try A’arif’s traffic warning">جرّب محاكاة إنذار أعيرف</a>
+        </div>
+      </div>
+
+      <div class="sculpture" id="sculpture">
+        <div class="logo-perspective" dir="ltr" role="img" aria-label="شعار شيخة العمير S.A" data-en-label="Sheikha Alomair’s S.A logo">
+          <div class="logo-wordmark" aria-hidden="true">
+            <span class="logo-face">S<span>.</span>A</span>
+          </div>
+        </div>
+        <button id="rotate-sculpture" class="rotate-button" type="button" hidden>
+          <span class="rotate-icon" aria-hidden="true">↻</span>
+          <span data-en="Rotate logo">تدوير الشعار</span>
+        </button>
+      </div>
+    </section>
+<section class="wrap portfolio-section" id="work" aria-labelledby="work-title" tabindex="-1">
+    <header class="section-topline">
+    <h2 class="section-heading" id="work-title" data-en="Selected projects">مشاريع مختارة</h2>
+    <a href="./work.html#work" class="text-link" data-en="All projects">كل المشاريع</a>
+  </header>
+    <div class="project-grid">
+      <article class="project-tile project-tile--feature" data-reveal>
+          <a class="project-link" href="./projects/smart-road-lighting.html" aria-labelledby="tile-title-smart-road-lighting">
+            <div class="project-art project-art--type project-art--road">
+    <div class="project-geometry" aria-hidden="true"><svg class="road-motif" aria-hidden="true" viewBox="0 0 620 360" preserveAspectRatio="xMidYMid slice">
+  <path class="road-trace" d="M-84 342 642 38M-34 390 700 80M-118 291 595-8"/>
+  <path class="road-lights" d="M-5 307 441 120M-48 348 439 144"/>
+  <path class="road-lights road-lights--danger" d="M460 112 561 69M459 136 560 93"/>
+  <path class="road-line" d="M-30 350 635 71"/>
+</svg></div>
+    <h3 class="project-display" id="tile-title-smart-road-lighting" data-en="A’arif">أعيرف</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Road safety concept">تصوّر هندسي للسلامة المرورية</p>
+
+              <p class="project-hook" data-en="What if the road warned you about a stalled vehicle ahead?">ماذا لو نبّهك الطريق إلى مركبة متعطّلة أمامك؟</p>
+              <span class="project-action" data-en="Project and simulation">عن المشروع والمحاكاة</span>
+            </div>
+          </a>
+        </article><article class="project-tile" data-reveal>
+          <a class="project-link" href="./projects/abiya.html" aria-labelledby="tile-title-abiya">
+            <div class="project-art project-art--type project-art--abiya">
+    <div class="project-geometry" aria-hidden="true"><span></span></div>
+    <h3 class="project-display" id="tile-title-abiya" data-en="ABIYA">عَبِيّة</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Collaborative learning experience">تجربة تعليمية تعاونية</p>
+
+              <p class="project-hook" data-en="An interactive way to get to know horses and learn to care for them.">تجربة تفاعلية للتعرّف على الخيل وكيفية العناية بها.</p>
+              <span class="project-action" data-en="Explore the experience">عن التجربة</span>
+            </div>
+          </a>
+        </article><article class="project-tile" data-reveal>
+          <a class="project-link" href="./projects/diabetes-awareness.html" aria-labelledby="tile-title-diabetes-awareness">
+            <div class="project-art project-art--type project-art--learn">
+    <div class="project-geometry" aria-hidden="true"><span></span></div>
+    <h3 class="project-display" id="tile-title-diabetes-awareness" data-en="Diabetes Awareness">التوعية بالسكري</h3>
+  </div>
+            <div class="project-tile-copy">
+              <p class="project-category" data-en="Educational game">لعبة تعليمية</p>
+
+              <p class="project-hook" data-en="A game that helps children understand what the pancreas does and explore healthy eating.">لعبة للأطفال تشرح دور البنكرياس وتعرّفهم بالعادات الغذائية الصحية.</p>
+              <span class="project-action" data-en="Explore the game">اكتشف اللعبة</span>
+            </div>
+          </a>
+        </article>
+    </div>
+
+  </section><section class="wrap portfolio-section impact-section" id="journey" tabindex="-1" aria-labelledby="journey-title">
+    <header class="section-topline">
+    <h2 class="section-heading" id="journey-title" data-en="Impact &amp; Contributions">الأثر والمساهمات القيادية</h2>
+    <a href="./journey.html" class="text-link" data-en="Professional journey">المسيرة المهنية</a>
+  </header>
+    <div class="impact-grid">
+      <article class="impact-card">
+    <header>
+      <h3 data-en="UI/UX Design Hackathon">هاكاثون تصميم واجهات وتجارب المستخدم</h3>
+      <p class="impact-meta" data-en="November 9–12, 2026">من 9 إلى 12 نوفمبر 2026</p>
+    </header>
+    <dl class="impact-metrics">
+      <div>
+          <dt data-en="participants">مشاركًا ومشاركةً</dt>
+          <dd>
+            <span class="sr-only" data-en="More than 40">أكثر من 40</span>
+            <span aria-hidden="true" dir="ltr" class="impact-value"><span data-counter="40">40</span>+</span>
+          </dd>
+        </div><div>
+          <dt data-en="design projects">مشروعًا تصميميًا</dt>
+          <dd>
+            <span class="sr-only" data-en="37">37</span>
+            <span aria-hidden="true" dir="ltr" class="impact-value"><span data-counter="37">37</span></span>
+          </dd>
+        </div><div>
+          <dt data-en="competition tracks">مسارات تنافسية</dt>
+          <dd>
+            <span class="sr-only" data-en="3">3</span>
+            <span aria-hidden="true" dir="ltr" class="impact-value"><span data-counter="3">3</span></span>
+          </dd>
+        </div>
+    </dl>
+    <p class="impact-role" data-en="As vice president of FAB LAB HAIL, I helped lead and organize the hackathon.">بصفتي نائبة رئيس فاب لاب حائل، ساهمتُ في قيادة الهاكاثون وتنظيمه.</p>
+    <a href="./contributions.html#initiative-ux" class="text-link" data-en="Hackathon details">تفاصيل الهاكاثون</a>
+  </article>
+      <article class="impact-card">
+    <header>
+      <h3 data-en="Digital Game Development &amp; Environmental Simulation Bootcamp">معسكر تطوير الألعاب الرقمية والمحاكاة البيئية</h3>
+      <p class="impact-meta" data-en="Two weeks · Unreal Engine · FAB LAB HAIL, University of Hail">أسبوعان · Unreal Engine · فاب لاب حائل، جامعة حائل</p>
+    </header>
+    <dl class="impact-metrics">
+      <div>
+          <dt data-en="students">طالبًا وطالبةً</dt>
+          <dd>
+            <span class="sr-only" data-en="About 28">نحو 28</span>
+            <span aria-hidden="true" dir="ltr" class="impact-value">≈<span data-counter="28">28</span></span>
+          </dd>
+        </div><div>
+          <dt data-en="digital games completed">ألعاب رقمية منجزة</dt>
+          <dd>
+            <span class="sr-only" data-en="8">8</span>
+            <span aria-hidden="true" dir="ltr" class="impact-value"><span data-counter="8">8</span></span>
+          </dd>
+        </div><div>
+          <dt data-en="training hours">ساعة تدريبية</dt>
+          <dd>
+            <span class="sr-only" data-en="60">60</span>
+            <span aria-hidden="true" dir="ltr" class="impact-value"><span data-counter="60">60</span></span>
+          </dd>
+        </div>
+    </dl>
+    <p class="impact-role" data-en="As part of the instruction and supervision team, I helped deliver the bootcamp, train and supervise participants, and support their project development.">ضمن فريق الإشراف والتقديم، ساهمتُ في تقديم المعسكر والتدريب والإشراف على المشاركين ودعم تطوير مشاريعهم.</p>
+    <a href="./teaching.html#teaching-bootcamp" class="text-link" data-en="Bootcamp details">تفاصيل المعسكر</a>
+  </article>
+    </div>
+    <article class="impact-students">
+      <h3 data-en="Student projects &amp; workshops">دعم المشاريع الطلابية والورش</h3>
+      <div>
+        <p data-en="As the project team lead at the Programming and Development Club, I help students turn their ideas into prototypes and digital experiences. I deliver workshops, share what I know, and offer technical guidance.">بصفتي قائدة فريق المشاريع في نادي البرمجة والتطوير، أساعد الطلاب على تطوير أفكارهم وتحويلها إلى نماذج وتجارب رقمية. أقدّم ورشًا وأشارك المعرفة وأدعم الفرق بالتوجيه التقني.</p>
+        <a href="./experience.html#experience-programming-club" class="text-link" data-en="Project team leadership">قيادة فريق المشاريع</a>
+      </div>
+    </article>
+  </section><section class="short-about" id="about" tabindex="-1" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 id="about-title" class="chapter-heading">
+        <span class="editorial-line"><span data-en="Design to understand.">أصمّم للفهم.</span></span>
+        <span class="editorial-line"><span class="manifesto-accent" data-en="Build to explore.">وأبني للتجربة.</span></span>
+      </h2>
+      <div class="short-about-copy">
+        <p data-en="In game development and in my work with student project teams, my favorite moment is when an idea on paper becomes something people can try.">في تطوير الألعاب والعمل مع فرق المشاريع الطلابية، أكثر ما يحمّسني هو أن أرى فكرة بدأت على الورق تتحوّل إلى شيء يستطيع الناس تجربته.</p>
+        <a href="./about.html#about" class="text-link" data-en="Get to know me">تعرّف عليّ أكثر</a>
+      </div>
+    </div>
+  </section><section class="media-section" id="media" tabindex="-1" aria-labelledby="media-title">
+    <div class="wrap portfolio-section">
+      <header class="section-topline">
+    <h2 class="section-heading" id="media-title" data-en="Stories &amp; recognition">أخبار وتكريمات</h2>
+    <a href="./media.html#media" class="text-link" data-en="All stories">كل المنشورات</a>
+  </header>
+      <div class="editorial-list">
+        <a href="./recognition.html#award-khuta" class="editorial-link" data-en="Fourth place with team KHUTA at the AJA AI Hackathon">المركز الرابع مع فريق خُطى في هاكاثون AJA AI</a>
+        <a href="./media.html#story-jodayn" class="editorial-link" data-en="Starting cooperative training at JODAYN">بداية التدريب التعاوني في جودين</a><a href="./media.html#story-newsletter" class="editorial-link" data-en="The game bootcamp in the college newsletter">معسكر الألعاب في نشرة الكلية</a>
+      </div>
+    </div>
+  </section>    <section class="contact" id="contact" aria-labelledby="contact-title" tabindex="-1">
+      <div class="wrap contact-layout">
+        <header class="contact-copy">
+          <h2 id="contact-title" lang="en" dir="ltr"><span><span>LET'S</span></span> <span><span>CONNECT.</span></span></h2>
+          <p class="contact-intro" data-en="Good things start with a hello.">كل تعاون جميل يبدأ بمرحبًا.</p>
+        </header>
+        <div class="contact-interaction">
+          <a class="button contact-send" href="https://sheikha-alomair-portfolio.playfultoucan.chatgpt.site/#contact" data-hosted-contact data-en="Open contact form" target="_blank" rel="noopener noreferrer">افتح نموذج التواصل</a>
+        </div>
+      </div>
+    </section>
+<script type="application/json" id="archive-routes">{"about": "./about.html", "about-title": "./about.html", "focus": "./about.html", "focus-title": "./about.html", "focus-engineering": "./about.html", "focus-iot": "./about.html", "focus-ai": "./about.html", "focus-product": "./about.html", "focus-games": "./about.html", "focus-automation": "./about.html", "focus-leadership": "./about.html", "work": "./work.html", "work-title": "./work.html", "tile-title-smart-road-lighting": "./work.html", "tile-title-abiya": "./work.html", "tile-title-hail-race-2": "./work.html", "tile-title-diabetes-awareness": "./work.html", "tile-title-khuta": "./work.html", "tile-title-forest-fire-sensors": "./work.html", "experience": "./experience.html", "experience-title": "./experience.html", "experience-programming-club": "./experience.html", "experience-independent-games": "./experience.html", "experience-jodayn": "./experience.html", "experience-fablab": "./experience.html", "initiatives": "./contributions.html", "initiatives-title": "./contributions.html", "initiative-ux": "./contributions.html", "initiative-community": "./contributions.html", "initiative-space": "./contributions.html", "initiative-showcase": "./contributions.html", "initiative-naqlthon": "./contributions.html", "teaching": "./teaching.html", "teaching-title": "./teaching.html", "teaching-ai-games": "./teaching.html", "teaching-bootcamp": "./teaching.html", "awards": "./recognition.html", "awards-title": "./recognition.html", "award-khuta": "./recognition.html", "award-university": "./recognition.html", "credential-mlops": "./recognition.html", "credential-design": "./recognition.html", "credential-agentic": "./recognition.html", "credential-space": "./recognition.html", "credential-explorer": "./recognition.html", "timeline": "./journey.html", "timeline-title": "./journey.html", "media": "./media.html", "media-title": "./media.html", "story-jodayn": "./media.html", "story-bootcamp": "./media.html", "story-newsletter": "./media.html", "story-ux": "./media.html", "story-race": "./media.html", "story-diabetes": "./media.html", "story-college": "./media.html", "story-space": "./media.html", "story-naqlthon": "./media.html", "story-recognition": "./media.html"}</script>
+  </main>
+
+  <footer class="site-footer wrap">
+    <div class="footer-name">© 2026 <span data-en="Sheikha Alomair">شيخة العمير</span></div>
+    <a class="text-link" href="https://www.linkedin.com/in/sheikha-alomair-7531922a0/" target="_blank" rel="noopener noreferrer" aria-label="لينكدإن، يفتح في تبويب جديد" data-en-label="LinkedIn, opens in a new tab" lang="en">LinkedIn</a>
+    <a class="text-link back-to-top" href="#home" data-en="Back to top">العودة للأعلى</a>
+    <div class="footer-rights">
+      <p data-en="All rights reserved for Sheikha Alomair’s original content. Rights to collaborative and third-party material belong to their respective owners.">جميع الحقوق محفوظة للمحتوى الأصلي لشيخة العمير. تعود حقوق المواد التعاونية ومواد الأطراف الأخرى إلى أصحابها.</p>
+    </div>
+  </footer>
+</body>
+</html>
